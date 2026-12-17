@@ -231,22 +231,51 @@
     .art-label small { color: var(--gold); font-size: 9px; letter-spacing: .19em; }
     .art-label strong { font-family: var(--serif); font-size: 14px; font-weight: 400; letter-spacing: .1em; }
     .phone-illustration { position: relative; z-index: 1; width: min(285px, 66%); transform: rotate(-8deg); filter: drop-shadow(20px 24px 25px rgba(0,0,0,.4)); }
-    .card-visual {
+    .brand-display {
       position: relative;
       z-index: 2;
-      width: min(420px, 82%);
-      overflow: hidden;
-      border: 7px solid #fffbea;
-      border-radius: 10px;
+      width: min(390px, 86%);
+      aspect-ratio: 1;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255, 224, 43, .38);
+      border-radius: 50%;
       background: #ffe02b;
       box-shadow: 18px 24px 38px rgba(0,0,0,.32);
-      transform: rotate(-3deg);
     }
-    .card-visual img {
-      display: block;
-      width: 100%;
-      aspect-ratio: 3 / 2;
-      object-fit: cover;
+    .brand-display::before {
+      position: absolute;
+      inset: 18px;
+      border: 1px dashed rgba(21,32,28,.28);
+      border-radius: 50%;
+      content: "";
+    }
+    .brand-display-inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      justify-items: center;
+      color: #17634f;
+      transform: translateY(-4px);
+    }
+    .dinosaur-mark {
+      width: 190px;
+      height: 150px;
+      margin-bottom: -8px;
+    }
+    .brand-display-inner strong {
+      font-family: var(--serif);
+      font-size: 56px;
+      font-weight: 800;
+      letter-spacing: .02em;
+      line-height: 1;
+    }
+    .brand-display-inner small {
+      margin-top: 13px;
+      color: #15201c;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: .18em;
     }
     .phone-illustration .phone-shadow { fill: #070808; }
     .phone-illustration .phone-body { fill: url(#phoneFrame); stroke: #b7a16e; stroke-width: 1.3; }
@@ -437,7 +466,10 @@
       .hero-art { min-height: 340px; margin-top: -6px; }
       .orbit { width: 270px; }
       .phone-illustration { width: 190px; }
-      .card-visual { width: min(330px, 86%); border-width: 5px; }
+      .brand-display { width: min(300px, 82%); }
+      .dinosaur-mark { width: 145px; height: 115px; }
+      .brand-display-inner strong { font-size: 43px; }
+      .brand-display-inner small { font-size: 11px; }
       .art-label { right: 3%; bottom: 6%; }
       .service-band-inner { grid-template-columns: repeat(2, 1fr); padding: 14px 0; }
       .service-teaser { min-height: 48px; padding: 8px 12px; border-right: 0; }
@@ -541,10 +573,26 @@
         </div>
         <div class="hero-art" aria-label="金晶手機名片主視覺" role="img">
           <div class="orbit" aria-hidden="true"></div>
-          <div class="card-visual">
-            <img src="492688.png" alt="金晶手機現場維修站名片">
+          <div class="brand-display">
+            <div class="brand-display-inner">
+              <svg class="dinosaur-mark" viewBox="0 0 190 150" aria-hidden="true">
+                <path d="M55 121c-21-5-34-23-34-47 0-32 23-57 57-57 21 0 38 8 49 22l-15 12c-8-9-19-14-34-14-25 0-42 16-42 38 0 17 10 30 26 35Z" fill="#24a38a"/>
+                <path d="M39 77c-9-7-18-9-27-6 8 12 19 19 34 20Z" fill="#15201c"/>
+                <path d="M76 17c12-11 29-14 43-8-4 20-15 32-34 36Z" fill="#24a38a"/>
+                <path d="M112 38c24-5 42 5 48 24 4 12 2 24-7 35l-48-3c-12-1-23-8-29-18Z" fill="#35b99a"/>
+                <path d="M154 63c15-1 27 7 31 20-10 5-21 5-32 0Z" fill="#35b99a"/>
+                <path d="m156 82 22 10c-6 8-16 11-27 8Z" fill="#15201c"/>
+                <circle cx="133" cy="59" r="7" fill="#15201c"/>
+                <circle cx="135" cy="57" r="2" fill="#fffbea"/>
+                <path d="M95 96c-7 23-4 42 10 53h54c-16-15-22-35-18-59Z" fill="#24a38a"/>
+                <path d="M60 103c-14 9-22 21-21 36 20-3 36-12 48-29Z" fill="#35b99a"/>
+                <path d="m44 137-12 8m30-7-9 10m77-9 12 8m-30-8 9 10" stroke="#15201c" stroke-width="5" stroke-linecap="round"/>
+              </svg>
+              <strong>金晶</strong>
+              <small>手機現場維修站</small>
+            </div>
           </div>
-          <div class="art-label"><small>JIN JING SERVICE</small><strong>手機現場維修站</strong></div>
+          <div class="art-label"><small>JIN JING SERVICE</small><strong>專業維修・貼心服務</strong></div>
         </div>
       </div>
     </section>
@@ -644,7 +692,7 @@
 
   <footer>
     <div class="footer-inner wrap">
-      <p>© <span id="year">2026</span> 金晶手機現場維修站</p>
+      <p>© <span id="year">2026</span> 金晶手機現場維修站｜高雄市新興區八德一路401號</p>
       <div class="footer-links">
         <a href="#services">服務項目</a>
         <a href="#about">關於金晶</a>
