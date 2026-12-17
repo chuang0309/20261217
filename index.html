@@ -4,18 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111313">
-  <meta name="description" content="金晶手機現場維修站，提供手機維修、新機與二手機買賣、手機包膜、門號新辦續約服務。歡迎來電 07-2353366。">
+  <meta name="description" content="金晶手機現場維修站，提供手機維修、新機與二手機買賣、手機包膜、門號新辦續約服務。高雄市新興區八德一路401號，歡迎來電 07-2353366。">
   <title>金晶手機現場維修站｜手機維修・買賣・包膜・門號服務</title>
   <style>
     :root {
       color-scheme: dark;
-      --ink: #111313;
-      --ink-soft: #171a19;
-      --paper: #f3f0e9;
-      --muted: #a7aaa3;
-      --gold: #d7b778;
-      --gold-light: #ead7ad;
-      --line: rgba(243, 240, 233, .14);
+      --ink: #15201c;
+      --ink-soft: #1b2823;
+      --paper: #fffbea;
+      --muted: #b8c1ba;
+      --gold: #ffe02b;
+      --gold-light: #fff67a;
+      --green: #2c8d72;
+      --line: rgba(255, 255, 255, .14);
       --serif: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
       --sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
     }
@@ -38,8 +39,8 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      background: #d5b678;
-      color: #171714;
+      background: #ffe02b;
+      color: #15201c;
       font-size: 11px;
       font-weight: 600;
       letter-spacing: .16em;
@@ -75,9 +76,10 @@
       width: 42px;
       height: 42px;
       place-items: center;
-      border: 1px solid rgba(215, 183, 120, .72);
+      border: 1px solid rgba(255, 224, 43, .72);
       border-radius: 50%;
-      color: var(--gold);
+      background: #ffe02b;
+      color: #17634f;
       font-family: var(--serif);
       font-size: 21px;
       letter-spacing: -.08em;
@@ -114,8 +116,8 @@
       overflow: hidden;
       isolation: isolate;
       background:
-        radial-gradient(ellipse at 76% 45%, rgba(120, 103, 70, .2), transparent 34%),
-        linear-gradient(110deg, #111313 12%, #171a19 63%, #111313 100%);
+        radial-gradient(ellipse at 76% 45%, rgba(255, 224, 43, .14), transparent 34%),
+        linear-gradient(110deg, #15201c 12%, #1b2823 63%, #15201c 100%);
     }
     .hero::before {
       position: absolute;
@@ -229,6 +231,23 @@
     .art-label small { color: var(--gold); font-size: 9px; letter-spacing: .19em; }
     .art-label strong { font-family: var(--serif); font-size: 14px; font-weight: 400; letter-spacing: .1em; }
     .phone-illustration { position: relative; z-index: 1; width: min(285px, 66%); transform: rotate(-8deg); filter: drop-shadow(20px 24px 25px rgba(0,0,0,.4)); }
+    .card-visual {
+      position: relative;
+      z-index: 2;
+      width: min(420px, 82%);
+      overflow: hidden;
+      border: 7px solid #fffbea;
+      border-radius: 10px;
+      background: #ffe02b;
+      box-shadow: 18px 24px 38px rgba(0,0,0,.32);
+      transform: rotate(-3deg);
+    }
+    .card-visual img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+    }
     .phone-illustration .phone-shadow { fill: #070808; }
     .phone-illustration .phone-body { fill: url(#phoneFrame); stroke: #b7a16e; stroke-width: 1.3; }
     .phone-illustration .screen { fill: url(#screenGlow); }
@@ -418,6 +437,7 @@
       .hero-art { min-height: 340px; margin-top: -6px; }
       .orbit { width: 270px; }
       .phone-illustration { width: 190px; }
+      .card-visual { width: min(330px, 86%); border-width: 5px; }
       .art-label { right: 3%; bottom: 6%; }
       .service-band-inner { grid-template-columns: repeat(2, 1fr); padding: 14px 0; }
       .service-teaser { min-height: 48px; padding: 8px 12px; border-right: 0; }
@@ -474,7 +494,7 @@
 </head>
 <body>
   <div class="topline">
-    <span>手機維修・買賣・包膜</span>
+    <span>手機現場維修</span>
     <span>門號新辦・續約</span>
     <span>歡迎來電洽詢</span>
   </div>
@@ -519,36 +539,12 @@
           </div>
           <div class="hero-note">用心服務每一支手機，也珍惜每一份信任</div>
         </div>
-        <div class="hero-art" aria-label="手機展示插畫" role="img">
+        <div class="hero-art" aria-label="金晶手機名片主視覺" role="img">
           <div class="orbit" aria-hidden="true"></div>
-          <svg class="phone-illustration" viewBox="0 0 280 500" aria-hidden="true">
-            <defs>
-              <linearGradient id="phoneFrame" x1="0" x2="1" y1="0" y2="1">
-                <stop offset="0" stop-color="#f0dcad"/><stop offset=".24" stop-color="#8f7747"/><stop offset=".52" stop-color="#d4bd86"/><stop offset="1" stop-color="#665735"/>
-              </linearGradient>
-              <linearGradient id="screenGlow" x1="0" x2="1" y1="0" y2="1">
-                <stop offset="0" stop-color="#34382f"/><stop offset=".48" stop-color="#202724"/><stop offset="1" stop-color="#141817"/>
-              </linearGradient>
-              <radialGradient id="screenBloom" cx="70%" cy="28%" r="75%">
-                <stop offset="0" stop-color="#d2b778" stop-opacity=".55"/><stop offset="1" stop-color="#25302a" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-            <rect class="phone-shadow" x="30" y="13" width="220" height="476" rx="35"/>
-            <rect class="phone-body" x="34" y="8" width="212" height="474" rx="34"/>
-            <rect x="41" y="15" width="198" height="460" rx="29" fill="#080a09"/>
-            <rect class="screen" x="47" y="22" width="186" height="446" rx="25"/>
-            <rect x="47" y="22" width="186" height="446" rx="25" fill="url(#screenBloom)"/>
-            <path d="M61 357c38-76 68-86 104-54 21 18 42 13 68-34v187H47V363c5 1 9-.1 14-6Z" fill="#9b8559" opacity=".22"/>
-            <path d="M48 383c42-41 75-48 109-24 29 20 47 5 76-31" class="screen-line" opacity=".65"/>
-            <path d="M48 401c36-24 70-34 105-18 29 13 52 3 80-19" class="screen-line" opacity=".32"/>
-            <path d="M115 24h50c-1 8-7 12-15 12h-20c-8 0-14-4-15-12Z" fill="#080a09"/>
-            <circle cx="174" cy="29" r="3" fill="#2c342e"/>
-            <circle cx="142" cy="444" r="3" fill="none" stroke="#dac899" stroke-opacity=".55"/>
-            <g fill="#e2d4b3" opacity=".8"><circle cx="75" cy="45" r="1.3"/><circle cx="195" cy="92" r="1"/><circle cx="94" cy="124" r=".8"/><circle cx="202" cy="167" r="1.2"/><circle cx="82" cy="207" r=".8"/><circle cx="187" cy="246" r="1"/></g>
-            <path d="M75 278c20-36 45-52 72-52" stroke="#d7b778" stroke-width="1" fill="none" opacity=".6"/>
-            <circle cx="149" cy="226" r="2" fill="#ead7ad"/>
-          </svg>
-          <div class="art-label"><small>JIN JING SERVICE</small><strong>專業・安心・貼心</strong></div>
+          <div class="card-visual">
+            <img src="492688.png" alt="金晶手機現場維修站名片">
+          </div>
+          <div class="art-label"><small>JIN JING SERVICE</small><strong>手機現場維修站</strong></div>
         </div>
       </div>
     </section>
@@ -632,7 +628,7 @@
         <div class="contact-copy">
           <span class="eyebrow">LET'S TALK</span>
           <h2>有手機問題？歡迎找金晶</h2>
-          <p>服務內容或細節想進一步了解，現在就打電話聊聊。</p>
+          <p>高雄市新興區八德一路401號<br>營業時間：週一至週六 12:00–21:00｜週日公休</p>
         </div>
         <div class="contact-actions">
           <a class="contact-number" href="tel:072353366">07-2353366</a>
